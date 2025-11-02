@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+form{
+    margin: 30px auto;
+    background-color: chocolate;
+    color: black;
+    width: 50;
+    height: 80vh;
+    border: solid;
+    border-radius: 20px;
+}
+form.container{
+    width: 60%;
+    height: 60%;
+}
+aside{
+    padding: 10px;
+}
+form label{
+    
+    display: block;
+    margin-bottom: 5px;
+}
+input{
+    
+    width: 80%;
+    padding: 8px;
+    border-radius: 20px;
+}
+form [type="radio"]{
+    width: 10%;
+}
+form button{
+    background-color: black;
+    color: yellowgreen;
+    width: 50%;
+    padding: 8px;
+    border-radius: 20px;
+}

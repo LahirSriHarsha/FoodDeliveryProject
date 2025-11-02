@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+form.container {
+   
+    width: 500px;
+    margin: 50px auto;
+    
+}
+
+form{
+    background-color: chocolate;
+    color: black;
+    height: 42vh;
+    border: solid;
+    border-radius: 20px;
+    
+}
+aside{
+       
+    padding: 10px;
+   
+      
+}
+
+form label{
+    
+    display: block;
+    margin-bottom: 5px;
+}
+input{
+    
+    width: 70%;
+    padding: 8px;
+    border-radius: 20px;
+}
+
+form button{
+    background-color: black;
+    color: yellowgreen;
+    width: 20%;
+    padding: 8px;
+    border-radius: 20px;
+}

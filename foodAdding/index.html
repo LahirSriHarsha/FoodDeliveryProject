@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="../bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <main class="container-sm">
+        <form action="" class="container row my-5">
+            <aside class=" col-md-6 col-12 ">
+                <label for="image">Upload Food Image</label>
+                <input type="file" name="image" >
+            </aside>
+             <aside class="col-md-6 col-12 ">
+                <label for="itemName">Item Name</label>
+                <input type="text" placeholder="Enter the Food Item name" name="itemName" >
+            </aside>
+             <aside class="col-md-6 col-12">
+                <label for="quantity">Quantity</label>
+                <input type="number" placeholder="Enter the quantity" name="quantity" >
+            </aside>
+             <aside class="col-md-6 col-12 ">
+                <label for="price">Price</label>
+                <input type="number" placeholder="Enter The Price" name="price" >
+            </aside>
+             <aside class="col-md-6 col-12 ">
+                <label for="category">Category</label>
+                <select name="category" id="category" name="category">
+                    <option value="veg">Veg</option>
+                    <option value="non-veg">Non-veg</option>
+                </select>
+            </aside>
+             <aside class="col-md-6 col-12 ">
+                <label for="rating">Rating</label>
+                <input type="number" placeholder="Enter The Rating" name="rating" >
+            </aside>
+            <aside>
+                <button>Submit</button>
+            </aside>
+        </form>
+    </main>
+    <script src="index.js"></script>
+    <script src="../bootstrap/bootstrap.js"></script>
+</body>
+</html>
